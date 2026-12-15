@@ -5,7 +5,8 @@
 I started in backend development and have expanded into frontend, mobile, and cloud technologies. I build practical applications and APIs, from data models and business logic to user-facing experiences and deployment.
 
 <p align="center">
-  <a href="https://github.com/alesioandresv-ops/portfolio">Portfolio</a> ·
+  <a href="https://portfolio.tempusapp.workers.dev/">Live Portfolio</a> ·
+  <a href="https://github.com/alesioandresv-ops/portfolio">Portfolio Source</a> ·
   <a href="https://www.linkedin.com/in/alesio-andres-vieira-nogueira-476489429">LinkedIn</a> ·
   <a href="https://github.com/alesioandresv-ops">GitHub</a>
 </p>
@@ -28,7 +29,8 @@ Technologies and areas I've worked with across projects:
 ## Selected projects
 
 ### [Personal Portfolio](https://github.com/alesioandresv-ops/portfolio)
-Bilingual personal portfolio built with Astro and Tailwind CSS.
+Bilingual personal portfolio built with Astro and Tailwind CSS.  
+**Live site:** [portfolio.tempusapp.workers.dev](https://portfolio.tempusapp.workers.dev/)
 
 ### [LibresInmuebles](https://github.com/alesioandresv-ops/LibresInmuebles)
 A full-stack property marketplace connecting owners with prospective renters and buyers. Includes property search, authentication, messaging, and moderation workflows.
