@@ -47,4 +47,4 @@ Growing as a full-stack developer by building complete, maintainable products—
 
 ---
 
-*Thanks for visiting. Explore the pinned repositories for project details, setup instructions, and implementation notes.*
+*Explore the projects above for setup instructions, technical details, and implementation notes.*
