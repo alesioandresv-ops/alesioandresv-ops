@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Alesio Andrés Vieira Nogueira 👋</h1>
 
 <p align="center">
-  <strong>Full-Stack Developer</strong> · Backend-first background · Argentina
+  <strong>Full-Stack Developer</strong> · Backend-first background
 </p>
 
 <p align="center">
